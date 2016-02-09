@@ -1,3 +1,5 @@
+# 1 Preliminary Proposals
+
 These were my preliminary proposals for my senior thesis project.
 
 1. An application that allows Maya users to view viewport renders in real-time on their iPad or iPhone and allows them to manipulate the camera using the gyroscope and accelerometer on the device. The application will allow the user to connect the mobile device to the computer running Maya over Wi-Fi.
