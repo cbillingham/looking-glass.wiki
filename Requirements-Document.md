@@ -9,10 +9,38 @@ This document is divided amongst three different types of requirements: function
 Most of the functional requirements for Maya Camera Capture are included with the graphical user interface the user interacts with on the iOS device. The idea is to make the design familiar to Maya users and to make the design mimic physical camera functionality. The plugin and iOS application will provide an easy way to select which Maya system to connect to over the network. I will start with the iOS user interface requirements broken into two parts, the menu and the camera view, and then proceed with the plugin requirements.
 
 ### 3.2.1 User Interface Menu
-The menu of the user interface will provide an easy way to connect
+The menu of the user interface will provide an easy way to change all the settings for the application. It will be organized as the main screen for the application with a simple list view layout.
+
+##### 3.2.1.1 The menu shall provide a beginning screen to see and select Maya systems running the plugin over the network.
+##### 3.2.1.2 The menu shall provide a button to turn on and off position tracking.
+##### 3.2.1.3 The menu shall provide a button to turn on and off rotational tracking.
+##### 3.2.1.4 The menu shall provide a list of cameras in the current Maya session and the ability to select one.
+##### 3.2.1.5 The menu shall provide a button to create a new camera.
+  - this will prompt the user to name the camera and then preselect that camera
+
+### 3.2.2 User Interface Camera View
+The camera view is the primary view for the application and allows the user to see their current frame as well as navigate through the timeline, switching between playing the current camera position and recording a new one.
+
+##### 3.2.2.1 The camera view shall display the current camera viewport in Maya.
+##### 3.2.2.2 The camera view shall display the current selected camera title at the top.
+##### 3.2.2.3 The camera view shall provide a video game joystick to move the position of the camera.
+##### 3.2.2.4 The camera view shall provide a lock button to unlock the camera from its currently assigned position.
+##### 3.2.2.5 The camera view shall provide a set button to set the current orientation for a single frame.
+##### 3.2.2.6 The camera view shall provide a record button to begin recording camera capture.
+##### 3.2.2.7 The camera view shall provide a play button to play through the current camera.
+##### 3.2.2.8 The camera view shall display a timeline frame slider at the bottom of the view.
+##### 3.2.2.9 The camera view shall provide a button on the slider that allows the user to easily shift through frames on the timeline.
+##### 3.2.2.10 The camera view shall provide a button that will bring up the menu view.
+
+### 3.2.3 Maya Plugin
+The Maya plugin will be an easily installed package that starts when Maya runs. It will provide some settings for the user to adjust the functionality of the plugin.
+
+##### 3.2.3.1 The plugin shall create a Camera Capture shelf with the plugin button on install.
+##### 3.2.3.2 The plugin shall provide a switch to turn the auto-load on Maya startup on and off.
+##### 3.2.3.3 The plugin shall automatically stream the selected camera view on a network port.
 
 ## 3.3. Performance Requirements
-
+The performance requirements for this application are primarily on the speed at which commands and video stream from
 
 ## 3.4. Environment Requirements
 
