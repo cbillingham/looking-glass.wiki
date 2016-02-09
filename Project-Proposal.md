@@ -1,13 +1,14 @@
-## General Description
+# 2 Project Proposal
+## 2.1 General Description
 
 Camera Capture for Maya is an iOS application that allows a Maya user to use their iPad or iPhone a camera capture device. The application will show a live view of the current camera frame as displayed in the Maya viewport. Users will be able to record camera motion in the application by playing the animation scene in real time. The app will allow the Maya camera to be controlled by the position, rotation, and movement of the device. For example, if the user wants to pan the Maya camera to the left they can turn their device to the left to control the camera in Maya.
 The tool will consist of two seperate programs. The first will be a Maya plugin running on a desktop or laptop computer with Maya that will primarily be written in Python. This program will recieve camera translation data and also transmit the camera viewport to the device. The second will be the iOS application, written in Swift, that reads the gyroscope and accelerometer data of the device, as well as display the camera capture interface to the user. The two pieces will communicate over a network port.
 
-## Related Work
+## 2.2 Related Work
 
 My application is partially inspired by an iOS application called Cameraman for Maya that allows the user to control the camera using the gyroscope on their iOS device. However, this application does not show the user what the current frame looks like on their device and it is limited to recording only the rotation of the camera using the gyroscope. This limited functionality prohibits the cinematrographer from seeing their viewport as they move the camera. My application will add this needed funcationality as well as allow the cinematographer more freedom to position the camera in any way.
 
-## Justification
+## 2.3 Justification
 
 This project was inspired by the Animation Pipeline class that I took last year. Being a film production and computer science major I am very interested in software engineering in the realm of animated films and computer graphics. I expecially enjoy working with the camera on live action film sets and I ahve always felt that working with the camera in Maya is very artificial because you cannot physically move the camera and position it with your hands. Professional animation studios have expensive equipment to capture handheld and other physical camera movement. This application will bring this ability to easily create camera movement to the average consumer without forcing them to buy very expensive equipment.
  
