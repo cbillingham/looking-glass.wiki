@@ -1,4 +1,4 @@
-# 1 Preliminary Proposals
+# 1 &nbsp; Preliminary Proposals
 
 These were my preliminary proposals for my senior thesis project.
 
