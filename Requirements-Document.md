@@ -43,25 +43,44 @@ The Maya plugin will be an easily installed package that starts when Maya runs. 
 The performance requirements for this application are primarily on the speed at which commands and video stream from
 
 ## 3.4. Environment Requirements
+There are two following environment requirements. The first is development requirements for developers that want to contribute to the project. The second is distribution requirements, the necessary requirements for using the application. Both environments are dependent on a system running Maya. It is also currently limited to iOS devices. Following both requirements is another section spcifying specific application system requirements.
 
 ### 3.4.1 Development Environment Requirements
+The requirements for development on this application include the following:
+
+Maya Python Plugin
+  - An OS running Autodesk Maya 2016 SP4
+  - Python 2.7 (Maya currently still uses 2.7)
+
+iOS Application
+  - Apple Mac OS X 10.10.5 or later
+  - Xcode 7.2.1
+
+Additionally, it will be useful to have an iOS device to test device positional information while developing.
 
 ### 3.4.2 Execution Environment Requirements
 
+
+### 3.4.3 Program Specific System Requirements
+
+Maya 2016 System Requirements
+```
       Category           Requirement
       ----------------   -----------------
-      Processor          Intel Pentium 4 or later
-      Hard Drive Space   350 MB
-      RAM                512 MB
-      OS                 Win XP or later, 
-                         OS X 10.6 or later,
-                         Ubuntu 12.04+, 
-                         Debian 7+, 
-                         OpenSuSE 12.2+, 
-                         Fedora Linux 17
-                         
-      
+      Processor          64-bit Intel® or AMD® multi-core processor
+      Hard Drive Space   4 GB of free disk space for install
+      RAM                4 GB of RAM (8GB recommended)
+      OS                 Windows® 10 Professional
+                         Windows® 8.1 Professional
+                         Windows® 7 (SP1) operating system
+                         Apple® Mac OS® X 10.9.5 and 10.10.x operating system
+                         Red Hat® Enterprise Linux® 6.5 WS operating system
+                         CentOS 6.5 Linux operating system
+```
+Xcode 7.2.1       
+```
       Category           Requirement
       ----------------   -----------------
       Processor          Intel Processor
-      OS                 OS X 10.7.4 or later
+      OS                 OS X 10.10.5 or later
+```
