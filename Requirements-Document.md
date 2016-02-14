@@ -40,10 +40,22 @@ The Maya plugin will be an easily installed package that starts when Maya runs. 
 ##### 3.2.3.3 The plugin shall automatically stream the selected camera view on a network port.
 
 ## 3.3. Performance Requirements
-The performance requirements for this application are primarily on the speed at which commands and video stream from
+The performance requirements for this application are primarily on the speed at which commands and video stream are transmitted over the network. The speed has to be fast enough so the feedback from the commands registers on the stream to the device.
+
+### 3.3.1 Video Stream Requirements
+##### 3.3.1.1 The speed of the video render shall be faster than the frame rate, usually 24 frames per second.
+##### 3.3.1.2 The speed of the video stream compression shall be 30 frames a second.
+##### 3.3.1.3 The speed of the network video stream shall be fast enough to see immediate feedback within a single frame.
+
+### 3.3.2 Maya Command Requirements
+##### 3.3.2.1 The speed of the maya commands sent from the device shall be sub-frame rate and shall be seen within a single frame.
+##### 3.3.2.2 If commands are stacked on top of each other at a rate faster than Maya can handle, all commands shall get buffered and read in the order they are sent.
+  - No commands will get dropped in the hold up.
+
+
 
 ## 3.4. Environment Requirements
-There are two following environment requirements. The first is development requirements for developers that want to contribute to the project. The second is distribution requirements, the necessary requirements for using the application. Both environments are dependent on a system running Maya. It is also currently limited to iOS devices. Following both requirements is another section spcifying specific application system requirements.
+There are two following environment requirements. The first is development requirements for developers that want to contribute to the project. The second is distribution requirements, the necessary requirements for using the application. Both environments are dependent on a system running Maya. It is also currently limited to iOS devices. Following both requirements is another section specifying specific application system requirements.
 
 ### 3.4.1 Development Environment Requirements
 The requirements for development on this application include the following:
@@ -60,6 +72,11 @@ Additionally, it will be useful to have an iOS device to test device positional 
 
 ### 3.4.2 Execution Environment Requirements
 
+To run the application a user will need the following requirements:
+  - An OS running Autodesk Maya 2016 SP4
+    - with Python 2.7 (Maya currently still uses 2.7)
+  - An iOS device running iOS 8 or later
+  - Access to a fast wireless network, or computer than can broadcast its own.
 
 ### 3.4.3 Program Specific System Requirements
 
