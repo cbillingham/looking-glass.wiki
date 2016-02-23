@@ -5,6 +5,8 @@ Maya Camera Capture is a Python and iOS application divided into two parts. The 
 
 This document is divided amongst three different types of requirements: functional, performance and environment requirements. Section 1.2 contains the functional requirements of the app, and will cover mostly app functionality performed by the Maya plugin as well as functionality that the iOS app will provide the user. Section 1.3 will address the performance requirements of the connection over the network to provide users with a satisfactory result. Finally, Section 1.4 will address simple environment requirements so that development and deployment requirements are clearly defined for fellow developers interested in the project.
 
+![](https://github.com/cbillingham/402/blob/master/images/MayaCam-UMLDiagram.png?raw=true)
+
 ## 3.2 Functional Requirements
 Most of the functional requirements for Maya Camera Capture are included with the graphical user interface the user interacts with on the iOS device. The idea is to make the design familiar to Maya users and to make the design mimic physical camera functionality. The plugin and iOS application will provide an easy way to select which Maya system to connect to over the network. I will start with the iOS user interface requirements broken into two parts, the menu and the camera view, and then proceed with the plugin requirements.
 
