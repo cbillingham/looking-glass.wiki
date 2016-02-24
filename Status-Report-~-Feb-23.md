@@ -5,8 +5,8 @@
 **February 23, 2016**  
 
 ###Accomplishments
-* Got Tango calibrated and running demos.
-* Tested Tango position tracking ability
+* Got Tango calibrated and running demos
+* Tested Tango position tracking ability with Tango Explorer and Calibrator
 * Set up gyroscope querying on iOS project
 * Begin testing Maya commandport buffer with multiple commands
 
