@@ -1,24 +1,26 @@
 # 3 &nbsp; Requirements Document
 
 ## 3.1 Introduction
-Maya Camera Capture is a Python and iOS application divided into two parts. The primary component is a Maya plugin that will run on a computer running Maya. The plugin will connect to Maya's interface and allow control over the Maya camera and rendering. The second component is an iOS front-end that connects to the Maya plugin over a network port. The
+Maya Camera Capture is a Python and iOS application divided into two parts. The primary component is a Maya plugin that runs on a computer running Maya. The plugin connects to Maya's interface and allows control over the Maya camera and rendering. The second component is an iOS front-end that connects to the Maya plugin over a network port. The system is depicted in the
+top-level UML diagram which is shown below.
 
-This document is divided amongst three different types of requirements: functional, performance and environment requirements. Section 1.2 contains the functional requirements of the app, and will cover mostly app functionality performed by the Maya plugin as well as functionality that the iOS app will provide the user. Section 1.3 will address the performance requirements of the connection over the network to provide users with a satisfactory result. Finally, Section 1.4 will address simple environment requirements so that development and deployment requirements are clearly defined for fellow developers interested in the project.
+This document is divided amongst three different types of requirements: functional, performance and environment requirements. Section 1.2 contains the functional requirements of the app, and covers mostly app functionality performed by the Maya plugin as well as functionality that the iOS app provides the user. Section 1.3 addresses the performance requirements of the connection over the network to provide users with a satisfactory result. Finally, Section 1.4 addresses simple environment requirements so that development and deployment requirements are clearly defined for fellow developers interested in the project.
 
 ![](https://github.com/cbillingham/402/blob/master/images/MayaCam-UMLDiagram.png?raw=true)
 
 ## 3.2 Functional Requirements
-Most of the functional requirements for Maya Camera Capture are included with the graphical user interface the user interacts with on the iOS device. The idea is to make the design familiar to Maya users and to make the design mimic physical camera functionality. The plugin and iOS application will provide an easy way to select which Maya system to connect to over the network. I will start with the iOS user interface requirements broken into two parts, the menu and the camera view, and then proceed with the plugin requirements.
+The functional requirements for Maya Camera Capture are included with the graphical user interface with which the user interacts on the iOS device. The Intent is to keep the design familiar to Maya users and to mimic physical camera functionality in the design of menues and buttons. The plugin and iOS application will provide a simple connection for the Maya system to connect to over the network. The iOS user interface requirements broken into two parts, the menu and the camera view, and then proceed with the plugin requirements.
 
 ### 3.2.1 User Interface Menu
-The menu of the user interface will provide an easy way to change all the settings for the application. It will be organized as the main screen for the application with a simple list view layout.
+The menu of the user interface provides functionality to change all the settings for the application. It will be organized as the main screen for the application with a simple list view layout.
 
 ##### 3.2.1.1 The menu shall provide a beginning screen to see and select Maya systems running the plugin over the network.
-##### 3.2.1.2 The menu shall provide a button to turn on and off position tracking.
-##### 3.2.1.3 The menu shall provide a button to turn on and off rotational tracking.
+##### 3.2.1.2 The menu shall provide a button to toggle position tracking.
+##### 3.2.1.3 The menu shall provide a button to toggle rotational tracking.
 ##### 3.2.1.4 The menu shall provide a list of cameras in the current Maya session and the ability to select one.
-##### 3.2.1.5 The menu shall provide a button to create a new camera.
-  - this will prompt the user to name the camera and then preselect that camera
+This will allow the user to select one of the cameras.
+##### 3.2.1.5 The menu shall provide a button to create a new camera.  
+This will prompt the user to name the camera and then preselect that camera.
 
 ### 3.2.2 User Interface Camera View
 The camera view is the primary view for the application and allows the user to see their current frame as well as navigate through the timeline, switching between playing the current camera position and recording a new one.
@@ -35,11 +37,12 @@ The camera view is the primary view for the application and allows the user to s
 ##### 3.2.2.10 The camera view shall provide a button that will bring up the menu view.
 
 ### 3.2.3 Maya Plugin
-The Maya plugin will be an easily installed package that starts when Maya runs. It will provide some settings for the user to adjust the functionality of the plugin.
+The Maya plugin will be an easily installed package that starts automatically when the user decides to run Maya on the desktop machine. It will provide some settings for the user to adjust the functionality of the plugin.
 
 ##### 3.2.3.1 The plugin shall create a Camera Capture shelf with the plugin button on install.
 ##### 3.2.3.2 The plugin shall provide a switch to turn the auto-load on Maya startup on and off.
-##### 3.2.3.3 The plugin shall automatically stream the selected camera view on a network port.
+##### 3.2.3.3 The plugin shall stream the selected camera view as a h264 video steam over a local network socket.
+This will allow the iOS piece to view the current camera view in real-time.
 
 ## 3.3. Performance Requirements
 The performance requirements for this application are primarily on the speed at which commands and video stream are transmitted over the network. The speed has to be fast enough so the feedback from the commands registers on the stream to the device.
@@ -50,10 +53,9 @@ The performance requirements for this application are primarily on the speed at 
 ##### 3.3.1.3 The speed of the network video stream shall be fast enough to see immediate feedback within a single frame.
 
 ### 3.3.2 Maya Command Requirements
-##### 3.3.2.1 The speed of the maya commands sent from the device shall be sub-frame rate and shall be seen within a single frame.
-##### 3.3.2.2 If commands are stacked on top of each other at a rate faster than Maya can handle, all commands shall get buffered and read in the order they are sent.
+##### 3.3.2.1 The speed of the maya commands sent from the device shall be sub-frame rate, faster than 30 commands a second, and shall be seen within a single frame.
+##### 3.3.2.2 If commands are stacked on top of each other at a rate faster than Maya recieves them, all commands shall get buffered and read in the order they are sent.
   - No commands will get dropped in the hold up.
-
 
 
 ## 3.4. Environment Requirements
