@@ -1,1 +1,3 @@
-Welcome to the 402 wiki!
+#Looking Glass Wiki
+
+##Table of Contents
