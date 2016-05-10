@@ -8,7 +8,7 @@
   3.1 [Introduction](https://github.com/cbillingham/looking-glass/wiki/Requirements-Document#31-introduction)   
   3.2 [Functional Requirements](https://github.com/cbillingham/looking-glass/wiki/Requirements-Document#32-functional-requirements)  
   ··· 3.2.1 [User Interface Menu](https://github.com/cbillingham/looking-glass/wiki/Requirements-Document#321-user-interface-menu)  
-  ··· 3.2.2 *[User Interface Camera View](https://github.com/cbillingham/looking-glass/wiki/Requirements-Document#322-user-interface-camera-view)*  
+  ··· 3.2.2 [User Interface Camera View](https://github.com/cbillingham/looking-glass/wiki/Requirements-Document#322-user-interface-camera-view)  
   ··· 3.2.3 [Maya Plugin](https://github.com/cbillingham/looking-glass/wiki/Requirements-Document#323-maya-plugin)  
   3.3 [Performance Requirements](https://github.com/cbillingham/looking-glass/wiki/Requirements-Document#33-performance-requirements)  
   ··· 3.3.1 [Video Stream](https://github.com/cbillingham/looking-glass/wiki/Requirements-Document#331-video-stream-requirements)  
