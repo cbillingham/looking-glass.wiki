@@ -1,6 +1,6 @@
-#Looking Glass Wiki
+# Looking Glass Wiki
 
-##Table of Contents
+## Table of Contents
 
 1. **[[Preliminary Proposals]]**  
 2. **[[Project Proposal]]**  
