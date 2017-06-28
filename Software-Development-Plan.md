@@ -1,6 +1,6 @@
-# 4 &nbsp; Software Development Plan
+# 4 Software Development Plan
 
-##4.1 Plan Introduction
+## 4.1 Plan Introduction
 This software development plan provides the details of the planned development for Looking Glass. Looking Glass is a Maya plugin and mobile device application that allows you to use your device as a virtual camera capture system. It allows users to see and record physical camera movements in their own hands.
 
 There are two primary reasons behind the development of Looking Glass. The first is the lack of an affordable virtual camera capture system for individuals and small companies. Looking Glass provides physical interaction for creating cinematic camera movements without the tangle of wires and motion-sensing cameras usually required. The second reason is to create a base of code for a mobile-driven, virtual camera capture system that can be open source and allow other developers to extend the functionality and device compatibility.
@@ -35,7 +35,7 @@ Looking Glass's development plan consists of two parts. The first part of develo
     </tr>
 </table>
 
-###4.1.1 Project Deliverables
+### 4.1.1 Project Deliverables
 * **Maya Server**
     - Completion by Week 13
     - Python server using Flask and flask-socketio
@@ -75,31 +75,31 @@ The host server computer requires a running version of Maya. The server will eve
   * 4 GB of free disk space for install
   * Three-button mouse
 
-####4.2.1.2 Mobile Device Application
+#### 4.2.1.2 Mobile Device Application
 The Looking Glass mobile device application will be developed for the Project Tango tablet. This tablet is currently only available as a development kit, but the technology will eventually be incorporated into other Android mobile devices. The reason for developing for Tango is it is the only application that will allow for accurate position tracking. Secondary to Project Tango, Looking Glass will also support iPad and iPhone devices with an iOS application.
 
 [Project Tango Devolopment Kit](https://www.google.com/atap/project-tango/)
 
-####4.2.1.3 End User Resources
+#### 4.2.1.3 End User Resources
 Looking Glass users must have the same hardware as the developer. Looking Glass is intended for users of Autodesk Maya. The required hardware for running Looking Glass are a computer that supports and is running Autodesk Maya 2016 and a supported mobile device (listed below).
 
-#####4.2.1.3.1 Desktop
+##### 4.2.1.3.1 Desktop
 Looking Glass requires a desktop or laptop computer that supports and is running Autodesk Maya 2016. To see the System requirements for Autodesk Maya see [Hardware Resources - Maya Server](#4211-maya-server).
 
-#####4.2.1.3.1 Supported Mobile Devices
+##### 4.2.1.3.1 Supported Mobile Devices
 Looking Glass supports [Project Tango](https://www.google.com/atap/project-tango/) tablets, which are currently only available as a development kit. Looking Glass is also intended to support Apple mobile devices running iOS 9.0 or higher.
 
-###4.2.2 Software Resources
+### 4.2.2 Software Resources
 Software resources used in Looking Glass are defined in this section of the development plan. This section divides up software by stack components, with general software used in the final section.
 
-####4.2.2.1 Maya Server
+#### 4.2.2.1 Maya Server
 * Python 2.7.6 (the version that is internal to Maya)
 * C++ 11 - Java-based graph database with a RESTful API for accessing data
 * MEL - Maya scripting language
 * Flask
 * flack-socketio
 
-####4.2.2.2 Mobile Device
+#### 4.2.2.2 Mobile Device
 
 Project Tango Application
 * Android 4.4 Kitkat
@@ -111,7 +111,7 @@ iOS Application
 * Swift
 * socket.io-swift-client
 
-####4.2.2.3 Miscellaneous
+#### 4.2.2.3 Miscellaneous
 * Sublime Text - Primary Text Editor and IDE
 * MayaSublime - package for sending python scripts to Maya console
 * Git - version control
@@ -143,10 +143,10 @@ Towards the end of the server being implemented, the Tango application developme
 ## 4.4 Schedule
 This section provides schedule information for Looking Glass.
 
-###4.4.1 GANTT Chart
+### 4.4.1 GANTT Chart
 [Project GANTT Chart](http://cbillingham.github.io/looking-glass/gantt)
 
-###4.4.2 Task/Resource Table
+### 4.4.2 Task/Resource Table
 <table cellpadding=10>
     <tr>
         <td align="justify"><strong>Task</strong></td>
